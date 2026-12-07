@@ -1,0 +1,204 @@
+{
+ "lights": [
+  {
+   "name": "light_ground_BATH ROOM",
+   "pos": [
+    9.296,
+    2.54,
+    -6.325
+   ]
+  },
+  {
+   "name": "light_ground_VERANDA",
+   "pos": [
+    2.565,
+    2.54,
+    -1.88
+   ]
+  },
+  {
+   "name": "light_ground_BED ROOM",
+   "pos": [
+    1.651,
+    2.54,
+    -9.55
+   ]
+  },
+  {
+   "name": "light_ground_BED ROOM.001",
+   "pos": [
+    5.131,
+    2.54,
+    -9.652
+   ]
+  },
+  {
+   "name": "light_ground_KITCHEN",
+   "pos": [
+    8.992,
+    2.54,
+    -9.703
+   ]
+  },
+  {
+   "name": "light_ground_LIVING",
+   "pos": [
+    10.871,
+    2.54,
+    -3.759
+   ]
+  },
+  {
+   "name": "light_ground_DINING",
+   "pos": [
+    7.493,
+    2.54,
+    -5.613
+   ]
+  },
+  {
+   "name": "light_ground_LIVING.001",
+   "pos": [
+    2.54,
+    2.54,
+    -5.867
+   ]
+  },
+  {
+   "name": "light_first_BATH ROOM",
+   "pos": [
+    9.296,
+    5.588,
+    -5.055
+   ]
+  },
+  {
+   "name": "light_first_BALCONY",
+   "pos": [
+    0.787,
+    5.588,
+    -0.813
+   ]
+  },
+  {
+   "name": "light_first_PANTRY",
+   "pos": [
+    7.391,
+    5.588,
+    -5.207
+   ]
+  },
+  {
+   "name": "light_first_BED ROOM",
+   "pos": [
+    1.854,
+    5.588,
+    -9.373
+   ]
+  },
+  {
+   "name": "light_first_BED ROOM.001",
+   "pos": [
+    4.14,
+    5.588,
+    -1.651
+   ]
+  },
+  {
+   "name": "light_first_LIVING",
+   "pos": [
+    2.388,
+    5.588,
+    -6.35
+   ]
+  },
+  {
+   "name": "light_first_DINING",
+   "pos": [
+    5.715,
+    5.588,
+    -9.347
+   ]
+  },
+  {
+   "name": "light_first_CAR PORCH",
+   "pos": [
+    9.093,
+    5.588,
+    -9.931
+   ]
+  },
+  {
+   "name": "light_second_BATH ROOM",
+   "pos": [
+    9.22,
+    8.636,
+    -5.055
+   ]
+  },
+  {
+   "name": "light_second_BALCONY",
+   "pos": [
+    -0.025,
+    8.636,
+    -6.706
+   ]
+  },
+  {
+   "name": "light_second_BALCONY.001",
+   "pos": [
+    9.246,
+    8.636,
+    -11.887
+   ]
+  },
+  {
+   "name": "light_second_PANTRY",
+   "pos": [
+    7.29,
+    8.636,
+    -5.08
+   ]
+  },
+  {
+   "name": "light_second_MASTERBED ROOM",
+   "pos": [
+    8.28,
+    8.636,
+    -9.195
+   ]
+  },
+  {
+   "name": "light_second_LIVING",
+   "pos": [
+    3.454,
+    8.636,
+    -6.401
+   ]
+  },
+  {
+   "name": "light_second_DINING",
+   "pos": [
+    5.842,
+    8.636,
+    -8.28
+   ]
+  },
+  {
+   "name": "light_stair",
+   "pos": [
+    4.902,
+    2.54,
+    -5.08
+   ]
+  },
+  {
+   "name": "light_stair.001",
+   "pos": [
+    4.902,
+    5.588,
+    -5.08
+   ]
+  }
+ ]
+}
