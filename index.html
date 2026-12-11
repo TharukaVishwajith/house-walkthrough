@@ -15,6 +15,10 @@
   #hud { left: calc(14px + env(safe-area-inset-left)); top: calc(14px + env(safe-area-inset-top)); padding: 10px 14px; font-size: 13px; line-height: 1.55; }
   #hud b { color: #ffd38a; }
   #floor { right: calc(14px + env(safe-area-inset-right)); top: calc(14px + env(safe-area-inset-top)); padding: 8px 14px; font-size: 15px; font-weight: 600; }
+  #view-images { position: fixed; z-index: 21; top: calc(60px + env(safe-area-inset-top)); right: calc(14px + env(safe-area-inset-right));
+                 display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 10px;
+                 background: #26313f; color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; }
+  #view-images:hover, #view-images:focus-visible { background: #3f5064; }
   #start { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(15, 20, 28, .55); z-index: 10; }
   #start .card { background: #fff; border-radius: 14px; padding: 24px 26px; max-width: 380px; margin: 16px; text-align: center; box-shadow: 0 10px 40px rgba(0,0,0,.3); }
   #start h1 { margin: 0 0 8px; font-size: 21px; }
@@ -55,6 +59,7 @@
     <div class="row"><button data-go="4">Garage</button><button id="runBtn">Run</button></div>
   </div>
 </div>
+<a id="view-images" href="./gallery.html">View images</a>
 <div id="start" style="display:none">
   <div class="card">
     <h1>House walkthrough</h1>
